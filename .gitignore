@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.rehearsal/
+.DS_Store
