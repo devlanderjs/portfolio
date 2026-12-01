@@ -2,7 +2,14 @@ import { useState } from 'react';
 
 const projects = [
   { title: 'React CORS demo', platform: 'Web', description: 'Trace a request from a React frontend to a Node API.', stack: 'React / Express' },
-  { title: 'Offline field notes', platform: 'Mobile', description: 'Keep field notes on a phone, even without a connection.', stack: 'React Native / Expo' },
+  { title: 'My Mobile Application', platform: 'Mobile', description: 'Keep field notes on a phone, even without a connection.', stack: 'React Native / Expo' },
+  { title: 'My Web Application', platform: 'Web', description: 'Keep field notes on a phone, even without a connection.', stack: 'React / Express' },
+  { title: 'My Desktop Application', platform: 'Desktop', description: 'Keep field notes on a phone, even without a connection.', stack: 'React Native / Expo' },
+  { title: 'My Server Application', platform: 'Server', description: 'Keep field notes on a phone, even without a connection.', stack: 'React / Express' },
+  { title: 'My Database Application', platform: 'Database', description: 'Keep field notes on a phone, even without a connection.', stack: 'React Native / Expo' },
+  { title: 'My Cloud Application', platform: 'Cloud', description: 'Keep field notes on a phone, even without a connection.', stack: 'React / Express' },
+  { title: 'My AI Application', platform: 'AI', description: 'Keep field notes on a phone, even without a connection.', stack: 'React Native / Expo' },
+  { title: 'My Machine Learning Application', platform: 'Machine Learning', description: 'Keep field notes on a phone, even without a connection.', stack: 'React / Express' },
 ];
 
 export default function App() {
